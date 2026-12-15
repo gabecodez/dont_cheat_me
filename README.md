@@ -1,1 +1,11 @@
-Don't Cheat Me is a very basic plagiarism checker built with Python. It has very basic functionality, finding similarity data points in the vocabulary of two texts.
+# Don't Cheat Me
+
+A Python CLI experiment that compares shared words and their relative positions in two texts.
+
+## Run locally
+
+Run `python text_sim.py` and follow the prompts to supply two texts and any words to exclude.
+
+## Development
+
+The normalization and comparison live in `text_sim.py`. Compare two short texts with known overlap, then exercise the case where they share no words. The output is a word-position heuristic.
